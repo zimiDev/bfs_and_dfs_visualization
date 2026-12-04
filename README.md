@@ -2,16 +2,17 @@
 
 An offline, dependency-free teaching app for comparing breadth-first search (BFS) and depth-first search (DFS). It uses plain HTML, CSS, and JavaScript and works from `file://`.
 
+[Open the live demo](https://zimidev.github.io/bfs_and_dfs_visualization/)
+
 ## Run
 
-Double-click `index.html`, or serve this folder locally:
+Double-click `index.html`, or run the following command from the repository root:
 
 ```sh
-cd bfs_and_dfs_example
-python3 -m http.server
+python3 -m http.server --bind 127.0.0.1 8000
 ```
 
-Then open <http://localhost:8000>.
+Then open <http://127.0.0.1:8000>.
 
 ## Verify algorithms
 
