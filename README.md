@@ -4,7 +4,9 @@ An offline, dependency-free teaching app for comparing breadth-first search (BFS
 
 [Open the live demo](https://zimidev.github.io/bfs_and_dfs_visualization/) · [Algorithm test runs](https://github.com/zimiDev/bfs_and_dfs_visualization/actions)
 
-Try **Detour** to see where BFS finds the shorter route and DFS explores more of the grid. Use the step controls to replay the comparison.
+![The same grid produces a two-move BFS route and a ten-move DFS route.](docs/detour.svg)
+
+Try **DFS takes a detour** to see where BFS finds the shorter route and DFS explores more of the grid. Use the step controls to replay the comparison.
 
 ## Run
 
