@@ -2,7 +2,9 @@
 
 An offline, dependency-free teaching app for comparing breadth-first search (BFS) and depth-first search (DFS). It uses plain HTML, CSS, and JavaScript and works from `file://`.
 
-[Open the live demo](https://zimidev.github.io/bfs_and_dfs_visualization/)
+[Open the live demo](https://zimidev.github.io/bfs_and_dfs_visualization/) · [Algorithm test runs](https://github.com/zimiDev/bfs_and_dfs_visualization/actions)
+
+Try **Detour** to see where BFS finds the shorter route and DFS explores more of the grid. Use the step controls to replay the comparison.
 
 ## Run
 
